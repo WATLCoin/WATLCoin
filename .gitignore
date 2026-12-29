@@ -1,0 +1,7 @@
+# build artifacts
+*.o
+*.pyc
+__pycache__/
+/dogecoin/
+/src-build/
+release/out/

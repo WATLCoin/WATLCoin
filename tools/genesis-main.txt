@@ -1,0 +1,6 @@
+text   Wattlecoin 20 Dec 2026: merge-mined Scrypt, fair launch, no premine
+time   1797724800
+bits   0x1e0ffff0
+nonce  1059540
+hash   3adf176e8708f1d11e3c6a17cfca067024dcfa70e8395aaedb69bca622aaa5e1
+merkle cde62fefc11b313b1a0857d073eccbc1943956aed24bd4b58d451c747c3817e3

@@ -1,0 +1,6 @@
+text   Wattlecoin regtest
+time   1797724802
+bits   0x207fffff
+nonce  4
+hash   26e602c451d69a7f8a301a1dab557cdd0fc639e982a5605b117b9817dfddee5c
+merkle 3a207a612aaf7b7fad01c2bb67ce28ba7eb6a6f851c3a43db114d1964d28fef7

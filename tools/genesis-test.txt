@@ -1,0 +1,6 @@
+text   Wattlecoin testnet 20 Dec 2026
+time   1797724801
+bits   0x1e0ffff0
+nonce  466652
+hash   96843d69346e438b0b728b8e5f174bdcd70e24373c3c0fbf18db96c6bf25a274
+merkle 5c3b41ab43956d96b3c98ced3136d562c5527e0a4af0bd645cd5bbe834a6e3ab
