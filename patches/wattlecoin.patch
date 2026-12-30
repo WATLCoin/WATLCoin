@@ -2,6 +2,15 @@ diff --git a/configure.ac b/configure.ac
 index d8df3d199..98b9d22bc 100644
 --- a/configure.ac
 +++ b/configure.ac
+@@ -2,7 +2,7 @@
+ AC_PREREQ([2.60])
+ define(_CLIENT_VERSION_MAJOR, 1)
+ define(_CLIENT_VERSION_MINOR, 14)
+-define(_CLIENT_VERSION_REVISION, 9)
++define(_CLIENT_VERSION_REVISION, 10)
+ define(_CLIENT_VERSION_BUILD, 0)
+ define(_CLIENT_VERSION_IS_RELEASE, true)
+ define(_COPYRIGHT_YEAR, 2024)
 @@ -10,16 +10,16 @@ define(_COPYRIGHT_HOLDERS,[The %s developers])
  define(_COPYRIGHT_HOLDERS_SUBSTITUTION,[[Bitcoin Core and Dogecoin Core]])
  define(_CURRENT_RELEASE_DATE,[[2024-12-01]])
@@ -11371,7 +11380,7 @@ diff --git a/src/chainparams.cpp b/src/chainparams.cpp
 index 5f8ebaa7a..c923ece53 100644
 --- a/src/chainparams.cpp
 +++ b/src/chainparams.cpp
-@@ -49,324 +49,201 @@ static CBlock CreateGenesisBlock(const char* pszTimestamp, const CScript& genesi
+@@ -49,324 +49,202 @@ static CBlock CreateGenesisBlock(const char* pszTimestamp, const CScript& genesi
   *     CTxOut(nValue=50.00000000, scriptPubKey=0x5F1DF16B2B704C8A578D0B)
   *   vMerkleTree: 4a5e1e
   */
@@ -11544,6 +11553,7 @@ index 5f8ebaa7a..c923ece53 100644
 +        // seed in src/chainparamsseeds.h as a fallback after 60 s if DNS returns nothing.
 +        vSeeds.clear();
 +        vSeeds.push_back(CDNSSeedData("watlcoin.com", "seed.watlcoin.com", false));
++        vSeeds.push_back(CDNSSeedData("watlcoin.com", "seed1.watlcoin.com", false));
          vFixedSeeds = std::vector<SeedSpec6>(pnSeed6_main, pnSeed6_main + ARRAYLEN(pnSeed6_main));
  
 -        fMiningRequiresPeers = true;
@@ -11880,7 +11890,7 @@ diff --git a/src/chainparamsseeds.h b/src/chainparamsseeds.h
 index 3735f497a..1bafa704c 100644
 --- a/src/chainparamsseeds.h
 +++ b/src/chainparamsseeds.h
-@@ -8,256 +8,8 @@
+@@ -8,256 +8,9 @@
   * IPv4 as well as onion addresses are wrapped inside a IPv6 address accordingly.
   */
  static SeedSpec6 pnSeed6_main[] = {
@@ -12134,8 +12144,9 @@ index 3735f497a..1bafa704c 100644
 -    {{0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0xff,0xff,0x49,0x8f,0x65,0x02}, 22556},
 -    {{0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0xff,0xff,0xd4,0x08,0xfb,0x39}, 22556},
 -    {{0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0xff,0xff,0x18,0x6b,0x42,0xd6}, 22556}
-+    // Wattlecoin relay/seed node, 108.61.169.105:24556 (used when a new node knows no peers yet)
-+    {{0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0xff,0xff,0x6c,0x3d,0xa9,0x69}, 24556}
++    // Wattlecoin relay/seed nodes (used when a new node knows no peers yet)
++    {{0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0xff,0xff,0x6c,0x3d,0xa9,0x69}, 24556}, // seed.watlcoin.com  108.61.169.105 (Sydney)
++    {{0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0xff,0xff,0x17,0x5e,0xce,0x74}, 24556}  // seed1.watlcoin.com 23.94.206.116 (US)
  };
  
  static SeedSpec6 pnSeed6_test[] = {
